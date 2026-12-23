@@ -1,0 +1,10 @@
+Python packages used for task 1:
+1)pandas
+2)numpy
+3)matplotlib
+4)seaborn
+5)python-chess
+6)XGBoost
+7)scikit-learn
+8)jupyter
+9)nbformat
